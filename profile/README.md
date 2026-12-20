@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # The Digital Malik Labs
 
 **Engineer-Led SEO, AI Search & Digital Visibility Research**
